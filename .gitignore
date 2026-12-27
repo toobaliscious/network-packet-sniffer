@@ -1,0 +1,10 @@
+# Local runtime credentials (never commit real credentials)
+users.json
+
+# Python / environment artifacts
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*

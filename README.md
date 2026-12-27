@@ -93,7 +93,18 @@ This project simulates how SOC analysts investigate network traffic, analyze pac
 
 ## ⚙️ Setup Instructions
 
-### 1️⃣ Run the application
+### 1️⃣ Local Credentials Setup
+
+`users.json` is intentionally excluded from version control via `.gitignore`. Copy `users.example.json` to `users.json` for local testing (or let `app.py` create an empty local `users.json` on first run) and replace the placeholder password with a temporary local-only value:
+
+```bash
+cp users.example.json users.json
+```
+
+> Never commit real credentials or `users.json` to the repository.
+
+### 2️⃣ Run the application
 
 ```bash
 streamlit run app.py
+```
